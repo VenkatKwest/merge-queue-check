@@ -3,8 +3,10 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "is-odd": "3.0.1",
+    "is-buffer": "2.0.4",
     "is-number": "6.0.0",
-    "kind-of": "6.0.3"
+    "is-odd": "3.0.0",
+    "kind-of": "6.0.2",
+    "ms": "2.1.2"
   }
 }
