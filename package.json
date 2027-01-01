@@ -1,0 +1,10 @@
+{
+  "name": "merge-queue-check",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "is-odd": "3.0.0",
+    "is-number": "6.0.0",
+    "kind-of": "6.0.2"
+  }
+}
